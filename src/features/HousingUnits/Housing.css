@@ -1,0 +1,191 @@
+.cardFlipIn {
+  opacity: 0;
+  transform: rotateY(-90deg) translateY(10px);
+  animation: cardFlipIn 0.7s ease-out forwards;
+}
+
+@keyframes cardFlipIn {
+  0% { 
+    opacity: 0; 
+    transform: rotateY(-90deg) translateY(10px); 
+  }
+  60% { 
+    opacity: 1; 
+    transform: rotateY(10deg) translateY(-2px); 
+  }
+  100% { 
+    opacity: 1; 
+    transform: rotateY(0deg) translateY(0); 
+  }
+}
+
+
+/* עטיפה כללית לכרטיס flip */
+.flip-card-wrapper {
+  perspective: 1000px;
+}
+
+/* קומפוננטת inner שמסתובבת */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+/* מסובב בעת hover */
+.flip-card-wrapper:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* צד קדמי ואחורי */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px; /* תואם את הקוד הקיים שלך */
+}
+
+/* צד אחורי */
+.flip-card-back {
+  transform: rotateY(180deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* תמונה בצד האחורי */
+.flip-card-back img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+
+/* הכרטיס החיצוני */
+.flip-card-wrapper {
+  perspective: 1000px;
+  width: 100%;
+  height: 350px; /* גובה אחיד לכל הכרטיסים */
+}
+
+/* הכרטיס הפנימי (שיתהפך) */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+/* הפיכת הכרטיס בהובר */
+.flip-card-wrapper:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* צדדים קדמי ואחורי */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+}
+
+/* צד אחורי */
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+  background-color: #111;
+  min-height: 100vh;
+}
+
+.glowing-form {
+  background-color: #111;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0 0 20px #0ff, 0 0 40px #f0f, 0 0 60px #0ff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 24px;
+  color: #0ff;
+  animation: colorShift 3s infinite alternate;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #222;
+  color: #fff;
+  font-size: 16px;
+}
+
+.input::placeholder {
+  color: #aaa;
+}
+
+.image-upload {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.preview-image {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  background: linear-gradient(45deg, #0ff, #f0f, #0ff);
+  color: #111;
+  font-weight: bold;
+  animation: buttonGlow 3s infinite alternate;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes colorShift {
+  0% { color: #0ff; }
+  50% { color: #f0f; }
+  100% { color: #0ff; }
+}
+
+@keyframes buttonGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.btn {
+  background-size: 200% 200%;
+}

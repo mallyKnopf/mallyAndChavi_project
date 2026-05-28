@@ -1,38 +1,232 @@
-.App {
-  text-align: center;
+/* Example CSS styling for standard HTML tags */
+
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+    direction: rtl;
+    text-align: center;
+    background-color: bisque;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+#renter {
+
+    border: 5px, darkolivegreen, solid;
+    background-color: white(246, 215, 185);
+    width: 380px;
+    font-size: 30px;
+    color: darkolivegreen;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 700px;
+    margin: 30px;
+    text-align: center;
+    padding: 5px;
+    margin-top: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+#aba {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 900px;
+    width: 100%;
 }
 
-.App-link {
-  color: #61dafb;
+h2 {
+    font-size: 30px;
+    color: rgb(73, 102, 22);
+
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+#bb {
+
+    width: 200px;
+    height: 100px;
+
+    border: 3px, solid, rgb(73, 102, 22);
+    color: rgb(73, 102, 22);
+    font-size: 30px;
+    font-weight: 500;
+    background-color: bisque;
+}
+
+#bb:hover {
+    background-color: rgb(193, 204, 173);
+
+    color: rgb(73, 102, 22);
+
+
+}
+
+
+
+
+
+
+.home {
+    min-height: 100vh;
+    padding: 2rem;
+    background: radial-gradient(circle at top right, #e0f2fe 0, #f9fafb 45%, #e5e7eb 100%);
+    direction: rtl;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #0f172a;
+    box-sizing: border-box;
+}
+
+/* כפתור למעלה */
+#bb {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.6rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.35);
+    transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+}
+
+#bb:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.45);
+    opacity: 0.96;
+}
+
+/* גריד של כל השוכרים */
+#aba {
+    margin-top: 1.8rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.6rem;
+}
+
+/* כרטיס של שוכר אחד */
+#renter {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 1.2rem 1.4rem;
+    box-shadow: 0 16px 38px rgba(15, 23, 42, 0.14);
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    backdrop-filter: blur(8px);
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+#renter::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: -35px;
+    inset-block-start: -35px;
+    width: 110px;
+    height: 110px;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.18), transparent 60%);
+    opacity: 0.75;
+    pointer-events: none;
+}
+
+#renter:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 50px rgba(15, 23, 42, 0.2);
+    border-color: #60a5fa;
+}
+
+/* כותרות השדות בתוך הכרטיס */
+#renter h2 {
+    font-size: 0.85rem;
+    margin: 0.3rem 0 0.05rem;
+    color: #6b7280;
+}
+
+/* הערך שמגיע אחרי כל כותרת */
+#renter h2+* {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+/* רספונסיביות */
+@media (max-width: 600px) {
+    .home {
+        padding: 1.2rem;
+    }
+
+    #bb {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+.zx:hover {
+    width: 110px;
+    height: 110px;
+}
+
+.a{
+height: 25px;
+width: 300px;
+background-color: black;
+font-size: 25px;
+font-weight: 600;
+padding: 10px;
+margin: 10px;
+border-radius: 5%;
+}
+
+
+#a{
+border: #22c55e,2px,solid;
+color:#22c55e
+}
+#b{
+   border: #eab308,2px,solid; 
+   color:#eab308
+}
+#c{
+   border: #ec4899,2px,solid; 
+   color:#ec4899
+}
+#d{
+    border: #6366f1,2px,solid;
+    color:#6366f1
+}
+#e{
+    border: #a5b4fc,2px,solid;
+    color:#a5b4fc
+}
+#f{
+    border: #38bdf8,2px,solid;
+    color:#38bdf8
+}
+#g{
+    border: #ff2323,2px,solid;
+    color:#ff2323
+}
+#h{
+    border: #1322ff,2px,solid;
+    color:#1322ff
+}
+#i{
+    border: #22c55e,2px,solid;
+    color:#22c55e
+}
+#ok{
+margin-right: 30px;
+width: 280px;
+height: 50px;
+background-color: black;
+border: 4px,solid,#eab308;
+color:#eab308;
+font-size: 30px;
+}
+#ok:hover{
+background-color: #eab308;
+border: 4px,solid,black;
+color:black;
+
 }
